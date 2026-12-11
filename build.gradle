@@ -285,7 +285,7 @@ dependencies {
     def junitVersion = "${versions.junit}"
     def jacksonVersion = "${versions.jackson}"
     def jacksonDataBindVersion = "${versions.jackson_databind}"
-    def guavaVersion = "${versions.guava}"
+    def guavaVersion = "33.7.2-android"
 
     def log4jVersion = "${versions.log4j}"
     def protobufVersion = "${versions.protobuf}"
